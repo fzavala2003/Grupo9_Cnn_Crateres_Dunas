@@ -1,0 +1,16 @@
+[
+  {
+    "class": "crater",
+    "confidence": 99.99985694885254,
+    "image_path": "C:/Users/zaval/OneDrive/Documents/Marte_scraper/myproject/Dataset/test/crater/img1865.jpg",
+    "image_size": [
+      224,
+      224
+    ],
+    "probabilities": [
+      0.9999985694885254,
+      1.3953861071058782e-06
+    ],
+    "timestamp": "2026-01-12 09:07:58"
+  }
+]

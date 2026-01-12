@@ -1,0 +1,12 @@
+{
+    "class_names": [
+        "crater",
+        "duna"
+    ],
+    "image_size": [
+        224,
+        224
+    ],
+    "model_architecture": "MobileNetV2",
+    "created_at": "2026-01-12 02:41:36"
+}
